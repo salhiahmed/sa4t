@@ -47,6 +47,8 @@ searchEl.addEventListener('input', function(){ loadStudents(); });
   refreshIcons(); bindLogout('../auth/login.html');
   currentUser = await requireUser('../auth/login.html');
   if(!currentUser) return;
+  const displayName = (currentUser.user_metadata && currentUser.user_metadata.full_name) || '';
+  document.getElementById('teacherName').textContent = displayName;
   document.getElementById('userEmail').textContent = currentUser.email || '';
   loadStudents();
 })();

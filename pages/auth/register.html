@@ -28,10 +28,14 @@
 <h1 style="margin-top:16px"><i data-lucide="user-plus"></i> إنشاء حساب جديد</h1>
 <p class="muted">هذه أول مرة؟ املأ البيانات التالية ثم اضغط إنشاء الحساب.</p>
 <form id="registerForm">
+<label for="fullName">الاسم الكامل</label>
+<input id="fullName" type="text" autocomplete="name" required placeholder="مثال: محمد بن أحمد">
 <label for="email">البريد الإلكتروني</label>
 <input id="email" type="email" autocomplete="email" required placeholder="example@email.com" dir="ltr" style="text-align:left">
 <label for="password">كلمة المرور</label>
 <input id="password" type="password" autocomplete="new-password" required minlength="6" placeholder="••••••••" dir="ltr" style="text-align:left">
+<label for="confirmPassword">تأكيد كلمة المرور</label>
+<input id="confirmPassword" type="password" autocomplete="new-password" required minlength="6" placeholder="••••••••" dir="ltr" style="text-align:left">
 <p id="authMsg"></p>
 <button type="submit" class="btn btn-primary" style="width:100%"><i data-lucide="user-plus"></i> إنشاء الحساب</button>
 </form>
