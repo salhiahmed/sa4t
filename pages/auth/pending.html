@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تأكيد البريد الإلكتروني | SA4T</title>
+<link rel="preload" href="../../assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div class="auth-page">
+<header class="topbar"><div class="container nav">
+<a href="../../index.html" class="logo"><span class="logo-mark"><i data-lucide="graduation-cap"></i></span><span>SA4T<small>مساعد الأستاذ</small></span></a>
+<nav class="nav-links"><a href="../../index.html#features">المميزات</a><a href="../../index.html#how">كيف يعمل؟</a><a href="login.html" class="btn btn-primary small-btn" style="color:#fff"><i data-lucide="log-in"></i> تسجيل الدخول</a></nav>
+</div></header>
+<main class="auth-main"><div class="auth-shell">
+<section class="auth-side">
+<span class="icon-box" style="background:rgba(255,255,255,.2);width:58px;height:58px"><i data-lucide="mail-check"></i></span>
+<h2>خطوة أخيرة صغيرة</h2>
+<p>أرسلنا إليك رسالة تأكيد. افتح بريدك واضغط على زر التأكيد فيها، وستدخل مباشرة إلى لوحتك.</p>
+<img class="side-photo" src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?q=80&w=1200&auto=format&fit=crop" alt="فتح البريد الإلكتروني لتأكيد الحساب">
+</section>
+<section class="auth-formbox" style="text-align:center">
+<span class="icon-box" style="background:#E3EDE2;color:#1B7A4D;width:64px;height:64px;margin:0 auto 14px"><i data-lucide="mail"></i></span>
+<h1 style="justify-content:center">أكّد بريدك الإلكتروني</h1>
+<p class="muted">تم إنشاء حسابك بنجاح. لإكمال التفعيل، تحقق من صندوق الوارد ثم اضغط رابط التأكيد في الرسالة التي أرسلناها إليك.</p>
+<p id="pendingEmail" dir="ltr" style="font-weight:900;color:#14534A;word-break:break-all;margin:14px 0"></p>
+<div style="text-align:right;display:grid;gap:12px;margin:20px 0">
+<div style="display:flex;gap:10px;align-items:center;background:#F6F1E4;border:1px solid #D8CDB2;border-radius:14px;padding:12px 14px;font-weight:800;color:#2F4239"><i data-lucide="inbox" style="color:#1B7A4D"></i><span>افتح بريدك الإلكتروني وابحث عن رسالة SA4T</span></div>
+<div style="display:flex;gap:10px;align-items:center;background:#F6F1E4;border:1px solid #D8CDB2;border-radius:14px;padding:12px 14px;font-weight:800;color:#2F4239"><i data-lucide="mouse-pointer-click" style="color:#1B7A4D"></i><span>اضغط زر تأكيد البريد داخل الرسالة</span></div>
+<div style="display:flex;gap:10px;align-items:center;background:#F6F1E4;border:1px solid #D8CDB2;border-radius:14px;padding:12px 14px;font-weight:800;color:#2F4239"><i data-lucide="check-circle-2" style="color:#1B7A4D"></i><span>ستصل تلقائياً إلى لوحة الأستاذ الخاصة بك</span></div>
+</div>
+<p id="pendingMsg"></p>
+<button id="continueBtn" type="button" class="btn btn-primary" style="width:100%"><i data-lucide="check"></i> لقد أكدت بريدي، تابع</button>
+<button id="resendBtn" type="button" class="btn btn-light" style="width:100%;margin-top:10px"><i data-lucide="refresh-ccw"></i> إعادة إرسال رسالة التأكيد</button>
+<p class="muted" style="font-size:14px;margin-top:14px">لم تصلك الرسالة؟ تحقق من مجلد الرسائل غير المرغوب فيها (Spam)، أو أعد إرسالها بالزر أعلاه.</p>
+<p class="auth-links">عندك حساب بالفعل؟ <a href="login.html">سجّل الدخول</a></p>
+</section>
+</div></main>
+<footer><div class="container"><p class="copyright" style="border:0;margin:0;padding:0">© 2026 SA4T — صُنع بحب لأساتذة الإعلام الآلي في الجزائر 🇩🇿</p></div></footer>
+</div>
+<script src="../../assets/js/lib/supabase.js"></script>
+<script src="../../assets/js/auth/pending.js"></script>
+</body>
+</html>
